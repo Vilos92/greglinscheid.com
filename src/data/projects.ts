@@ -56,6 +56,22 @@ export const tools: readonly Project[] = [
 
 export const activeProjects: readonly Project[] = [
   {
+    name: 'typerion.dev',
+    href: 'https://typerion.dev',
+    details: [
+      {
+        kind: 'text',
+        value:
+          'A notebook app that runs TypeScript, Python, R, SQL and Lua right in the browser, with cells that feed each other, interactive controls and charts.'
+      },
+      {
+        kind: 'link',
+        href: 'https://github.com/typerionlabs/typerion',
+        label: 'github.com/typerionlabs/typerion'
+      }
+    ]
+  },
+  {
     name: 'nebulaser.io',
     href: 'https://nebulaser.io',
     details: [
@@ -103,29 +119,6 @@ export const activeProjects: readonly Project[] = [
     name: 'milo-engine',
     href: 'https://milo-engine.vercel.app/?dev',
     details: [{kind: 'text', value: 'An experiment in web animations and games.'}]
-  },
-  {
-    name: 'typerion.dev',
-    href: 'https://typerion.dev',
-    details: [
-      {
-        kind: 'text',
-        value: 'A Typescript notebook for developing, prototyping, and sharing software.'
-      },
-      {kind: 'text', value: 'No longer hosted.'},
-      {
-        kind: 'link',
-        href: 'https://github.com/Vilos92/typerion',
-        label: 'github.com/Vilos92/typerion'
-      },
-      {
-        kind: 'line',
-        parts: [
-          {kind: 'text', value: 'npm package: '},
-          {kind: 'link', href: 'https://www.npmjs.com/package/typerion', label: 'typerion'}
-        ]
-      }
-    ]
   },
   {
     name: 'greglinscheid.com',
